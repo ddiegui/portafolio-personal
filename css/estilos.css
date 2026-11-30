@@ -144,3 +144,22 @@ footer a {
         flex-direction: column;
     }
 }
+
+
+/* Imagen de experiencia profesional */
+
+.foto-experiencia {
+    width: 300px;
+    max-width: 100%;
+    border-radius: 8px;
+}
+
+/* Listas de habilidades */
+
+.tarjeta ul {
+    padding-left: 20px;
+}
+
+.tarjeta li {
+    margin-bottom: 8px;
+}
