@@ -451,7 +451,8 @@ footer a:hover {
 .video-presentacion video {
     display: block;
     width: 100%;
-    max-width: 800px;
+    max-width: 300px;
+    max-height: 420;
     margin: 0 auto;
     background-color: var(--color-primario-oscuro);
     border-radius: var(--radio);
@@ -473,6 +474,15 @@ footer a:hover {
     height: 200px;
     object-fit: cover;
     margin-bottom: 0.5rem;
+}
+
+/* Ajuste del logotipo de la fundación */
+
+.galeria img[src="img/fundacion.png"] {
+    object-fit: contain;
+    margin: 0 auto 0.5rem;
+    background-color: white;
+    padding: 10px;
 }
 
 .galeria figcaption {
